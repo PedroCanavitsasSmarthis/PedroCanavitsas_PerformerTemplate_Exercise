@@ -1,0 +1,16 @@
+.local/
+AllDependencies.json
+PackageCache.json
+nuget.cache
+*.nuget.props
+*.cache
+*.backup
+~*
+################################################################################
+# Added by UiPath Studio
+# Prevent caching and local artifacts from being committed
+################################################################################
+.local
+################################################################################
+# End of UiPath Studio common ignores
+################################################################################

@@ -1,0 +1,139 @@
+{
+  "name": "SmarthisTemplatePerformerPedroC",
+  "projectId": "c166fe2a-5915-4235-9422-75da40251510",
+  "description": "This automation retrieves client information from the Orchestrator queue, generates a security hash using the client data, and updates the corresponding work item in the ACME System.",
+  "main": "Main.xaml",
+  "dependencies": {
+    "Smarthis.UiPathLib": "[1.0.7]",
+    "UiPath.Excel.Activities": "[3.1.2]",
+    "UiPath.Mail.Activities": "[2.5.10]",
+    "UiPath.System.Activities": "[25.10.3]",
+    "UiPath.Testing.Activities": "[25.10.0]",
+    "UiPath.UIAutomation.Activities": "[25.10.21]",
+    "UiPath.WebAPI.Activities": "[2.3.2]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "24.10.6.0",
+  "projectVersion": "1.1.2",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "DataContract",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [
+      {
+        "templateType": "Generic",
+        "fileName": ".templates\\CalculateWorkingDay.xaml"
+      },
+      {
+        "templateType": "Generic",
+        "fileName": ".templates\\CloseOrKillAppGeneric.xaml"
+      },
+      {
+        "templateType": "Generic",
+        "fileName": ".templates\\SendReportMailSmtp.xaml"
+      },
+      {
+        "templateType": "Generic",
+        "fileName": ".templates\\StartStreamingServer.xaml"
+      },
+      {
+        "templateType": "Generic",
+        "fileName": ".templates\\StopStreamingServer.xaml"
+      },
+      {
+        "templateType": "Generic",
+        "fileName": ".templates\\DownloadStorageBucketFilesTemplate.xaml"
+      }
+    ],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "CSharp",
+  "entryPoints": [
+    {
+      "filePath": "07-CodedWorkflows\\JsonElementExtensions.cs",
+      "uniqueId": "72b55778-a9a0-4a99-978f-b97afccb2cf1",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "b616f754-3a1e-4359-8604-8d9768b56f7f",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "02-Framework\\Config\\Asset.cs",
+      "uniqueId": "ac5d15dc-f82e-42ff-b7e9-c8e27eb8117b",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "02-Framework\\Config\\Config.cs",
+      "uniqueId": "e4ef5ffa-42a0-441d-aca5-51e21a45efb2",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "02-Framework\\Config\\Credential.cs",
+      "uniqueId": "a9ae6f44-eff9-4e72-bf59-2ded3c7c1b09",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "02-Framework\\Config\\InitializeConfig.cs",
+      "uniqueId": "126a708e-5597-4d1d-99d5-d3afebc35836",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "02-Framework\\Config\\ProcessQueue.cs",
+      "uniqueId": "20e5e8bc-c843-4272-a778-b206c9cdd6c4",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "02-Framework\\Config\\TemplateParameter.cs",
+      "uniqueId": "8ed07433-150f-4c93-8af8-2ef0e8c7ff02",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "02-Framework\\Analytics\\CompleteAttemptForError.cs",
+      "uniqueId": "d82d7d4c-af5d-45b2-8a75-e15622fdedde",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": true,
+  "templateProjectData": {
+    "defaultProjectDescription": "This automation retrieves client information from the Orchestrator queue, generates a security hash using the client data, and updates the corresponding work item in the ACME System.",
+    "defaultProjectName": "SmarthisTemplatePerformer"
+  },
+  "publishData": {},
+  "targetFramework": "Windows"
+}

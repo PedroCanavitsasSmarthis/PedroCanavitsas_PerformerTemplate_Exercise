@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jUiLh8e8zkqFdBI0hPsBeA" Reference="p9X8e4Ba8UaTxVs7-RCG_w/R2Oefeeqw0OoZtl_xZ0TZg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" CVScreenId="929fe04f-e299-4309-b0f7-3afb951cea3c" CvElementArea="374, 689, 34, 31" CvType="Button" DesignTimeRectangle="377, 691, 30, 27" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tag='BUTTON' /&gt;" Guid="f4e90dfc-7226-4567-a2a8-46a9f98d7c65" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="929fe04f-e299-4309-b0f7-3afb951cea3c" CvTextArea="529, 694, 86, 17" CvType="Text" DesignTimeRectangle="481, 681, 184, 48" ElementType="Text" Guid="2d5d15a4-2d19-4f38-826f-1bdf5e508899" SearchSteps="FuzzySelector, CV">
+            <Target.CvTextArgument>
+              <p:InArgument x:TypeArguments="x:String">
+                <p:CSharpValue x:TypeArguments="x:String">in_strWIID</p:CSharpValue>
+              </p:InArgument>
+            </Target.CvTextArgument>
+            <Target.FuzzySelectorArgument>
+              <p:InArgument x:TypeArguments="x:String">
+                <p:CSharpValue x:TypeArguments="x:String">"&lt;webctrl tag='TABLE' /&gt;&lt;webctrl isleaf='1' tag='TD' aaname='" + in_strWIID + "' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='" + in_strWIID + "' /&gt;"</p:CSharpValue>
+              </p:InArgument>
+            </Target.FuzzySelectorArgument>
+          </Target>
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7751787bf55be19e7e99372b44b4d2d9.png" xmlns="">0hTZ-WgMKqEa2GSLBrb6uMg</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData IsVariable="False" Name="in_strWIID" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

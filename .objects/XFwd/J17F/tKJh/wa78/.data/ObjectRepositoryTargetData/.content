@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nPnRCFHVekWYyGI80LgO3g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/update/110256793" CVScreenId="48a0a897-d041-46ea-a06a-112139246804" CvElementArea="64, 608, 199, 45" CvTextArea="103, 620, 143, 22" CvTextArgument="Update Work Item" CvType="Button" DesignTimeRectangle="64, 608, 199, 45" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="d489fa67-fd0a-4ba6-a9ff-fc27ac420c76" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='WI-Update' title='ACME System 1' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="48a0a897-d041-46ea-a06a-112139246804" CvTextArea="45, 158, 144, 21" CvTextArgument="Update Work Item" CvType="Text" DesignTimeRectangle="46, 158, 142, 22" ElementType="Text" Guid="8f08003b-89f8-4dd3-9ccc-818df1a548ae" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="40dfb19c99cd77ea723ae1d385759e2d.png" xmlns="">0Hm_PzfY6iUeqeUHIuHuqjA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

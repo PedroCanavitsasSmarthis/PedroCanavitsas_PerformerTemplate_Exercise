@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OyJGezV9GEeTQ-Nn0D2GNA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="sha1-online.com" CVScreenId="2dcbb56d-69fc-4066-8015-bb03b37eef9b" CvType="AnyWordGroup" DesignTimeRectangle="761, 512, 608, 27" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='result-sha1' tag='SPAN' /&gt;" Guid="397b3d7d-8c4a-49d8-9ab6-3065aa5c4b5c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SHA1 online' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="2dcbb56d-69fc-4066-8015-bb03b37eef9b" CvTextArea="549, 514, 820, 23" CvTextArgument="Result for sha1: 957c2cb498b07ab3a01d7b538ee3866bc74ac59d" CvType="Text" DesignTimeRectangle="549, 513, 820, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl type='' tag='P' class='' aaname='Result for sha1:  ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Result for sha1:' /&gt;" Guid="3df56fd0-90e7-4230-b64c-dee0d31f4d2e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="944cfa03789da9a68320b65243d0f329.png" xmlns="">0PeyTqD_oZ0SGutkEaQL5SQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="23RmdaDCU0CeEwCB7xYGYA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="f2a48ad1-2ef4-4ddd-8680-c5bcc9b5253a" CvElementArea="64, 548, 277, 44" CvType="InputBox" DesignTimeRectangle="66, 549, 276, 43" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;ctrl name='ACME System 1' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='---  ' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='---' /&gt;" Guid="b0fb91bb-39e3-48bf-ba36-2ba81369414b" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Google Chrome' /&gt;" SearchSteps="FuzzySelector, CV" SelectionStrategy="AA" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f2a48ad1-2ef4-4ddd-8680-c5bcc9b5253a" CvTextArea="64, 521, 102, 17" CvTextArgument="New Status:" CvType="Text" DesignTimeRectangle="66, 518, 101, 26" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='ACME System 1' role='document' /&gt;&lt;ctrl idx='3' role='editable text' /&gt;" Guid="06d9e565-3de5-4e8e-9d89-4f7e3025bbac" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e516c495d5b0064dce819a4f612170a9.png" xmlns="">0R46vUAdt-kyappzvChh7ng</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

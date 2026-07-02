@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Open",
+  "Type": "Element",
+  "Id": "7tdgud4rIEC8LfSMSdP0Cw",
+  "Reference": "p9X8e4Ba8UaTxVs7-RCG_w/7tdgud4rIEC8LfSMSdP0Cw",
+  "ParentRef": "p9X8e4Ba8UaTxVs7-RCG_w/IrJu5Ni5q0mN9Gsjkn9N8g",
+  "Created": "2026-07-01T23:04:10.0463655Z",
+  "Updated": "2026-07-01T23:04:10.0463655Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

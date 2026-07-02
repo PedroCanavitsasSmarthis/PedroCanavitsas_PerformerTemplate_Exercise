@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome SHA1 online",
+  "Type": "App",
+  "Id": "T_mcJdlsYUKHI278I6p-8g",
+  "Reference": "p9X8e4Ba8UaTxVs7-RCG_w/T_mcJdlsYUKHI278I6p-8g",
+  "Created": "2026-07-01T21:53:22.1131532Z",
+  "Updated": "2026-07-01T21:53:22.1131532Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.21.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0Xg9O-wvek6SXkl3PVoSNA" Reference="p9X8e4Ba8UaTxVs7-RCG_w/bNCjv9GiAEC38Dj4xUMPdQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items" DesignTimeRectangle="375, 689, 34, 31" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="993fc82b-2f0f-4201-99cd-9b13651826f6" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACIAAAAfCAYAAACCox+xAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAHESURBVFhH1Zc9a4NQFIb7n4SCm1OgQ6GQkCEQaKaGDlkLlSylEFIoTh0zBCcpBDqUDiFDwS5pQLLZxSHgUJAQ3ISQtxzqV642iSYa+8BF8Fx9H49X0RMUhBN2x7EopshisYCu65hMJpkOyqCsML4IFTRNw3w+x2q1Wpt0SOjclEFZYRlfhCxpQl5QFmV6+CLUsiw7wUJZlOmxJpI3BxJxYFs2nCW7f3f2ErE1BWJdAMdx/uAvmpCGJhx28hZSijgw+g3wIQF2lG7eYCXoUCoRa9AMQssi5KEO07JgfCqQrkqBzMOUPfRPkossx+gKrkRdhhG5ahtq25M5x9MXW48nucjHnRvSgPLNFl1CsrW+yVZjSSxi9mu/ItUeDLYYYnTrdq2tsqVY/q9IcGtqkGds0SWPW7O+WHswIi+M8GLdsI4YkotQ1LuIkvf4njUhPavQTQPjVxlilQ8e33sVdkQ0nlQihDFoBTJx49TdlrsY2+zRUVKLEM5sBOm6AsEL5XgIlyIUzcb0MXix7SKzl8hGljZG/lrZLpOdCMHItF4sdoZPtiIEyXQqqHRUbGhIDiI7UnyRQnyzFuYrvjD/NUQh/vSOzQ9DT19h/bjWsQAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Image, SemanticSelector" SemanticSelectorArgument="The magnifying glass icon button to view the details of the work item" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="481, 681, 184, 48" ElementType="Text" Guid="0a8e3710-16e8-451d-beb2-5c6451f443a3" SearchSteps="FuzzySelector">
+            <Target.FuzzySelectorArgument>
+              <p:InArgument x:TypeArguments="x:String">
+                <p:CSharpValue x:TypeArguments="x:String">"&lt;webctrl tag='TABLE' /&gt;&lt;webctrl isleaf='1' tag='TD' aaname='" + in_strWIID + "' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='" + in_strWIID + "' /&gt;"</p:CSharpValue>
+              </p:InArgument>
+            </Target.FuzzySelectorArgument>
+          </Target>
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="11328fdbf4f03118f339a8dcfbb9c64f.png" xmlns="">0v-rrlfLZO0GvkIackRF7yw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

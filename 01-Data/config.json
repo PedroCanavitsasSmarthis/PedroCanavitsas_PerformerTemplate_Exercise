@@ -1,0 +1,40 @@
+﻿{
+		"processQueues": [
+			{
+				"name":"MainQueue",
+				"queueName":"Queue_DispatcherPerfTemplate_Exercise", 
+				"orchestratorFolder":"pedro.canavitsas@smarthis.com's workspace"
+			}
+		],
+		"templateParameters": {
+		    "maxRetryNumberInitApplications":3,
+            "maxConsecutiveApplicationExceptions":3,
+            "exScreenshotsFolderPath":"",
+            "businessProcessName":"PerformerTemplate_Exercise"
+		},
+		"processParameters":  {
+            "PLACEHOLDER_NAME":"PLACEHOLDER_VALUE"
+		},
+        "assets":[
+			{
+				"name":"ACME_URL",
+                "assetName":"Acme_URL_DispatcherTemplate_Exercise",
+                "orchestratorFolder":"pedro.canavitsas@smarthis.com's workspace"
+            },
+			{
+				"name":"SHA1_URL",
+                "assetName":"SHA1_URL_DispatcherTemplate_Exercise",
+                "orchestratorFolder":"pedro.canavitsas@smarthis.com's workspace"
+            }
+		],
+        "credentials":[
+			{
+				"name":"ACME_Login",
+                "credentialName":"Acme_Credential_DispatcherTemplate_Exercise",
+                "orchestratorFolder":"pedro.canavitsas@smarthis.com's workspace"
+            }
+		],
+
+	"secrets":[
+		]
+} 

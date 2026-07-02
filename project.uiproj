@@ -1,0 +1,6 @@
+{
+  "Name": "SmarthisTemplatePerformerPedroC",
+  "ProjectType": "Process",
+  "Description": "This automation retrieves client information from the Orchestrator queue, generates a security hash using the client data, and updates the corresponding work item in the ACME System.",
+  "MainFile": "Main.xaml"
+}
